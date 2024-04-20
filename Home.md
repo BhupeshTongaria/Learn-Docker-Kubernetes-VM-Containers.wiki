@@ -9,7 +9,6 @@ Overall Status: <b><font color = amber> Differnces between Docker and VMs</b>
 
 | Aspect               | Docker Containers      | Virtual Machines (VMs) |
 |--|--|--|
-
 | Technology           | Containerization       | Virtualization |
 
 | Overhead             | Low                    | High |
