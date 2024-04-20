@@ -24,6 +24,3 @@ Overall Status: <b><font color = amber> Differnces between Docker and VMs</b>
 ![Alt text](https://github.com/BhupeshTongaria/Learn-Docker/blob/94789b9ec745f7611b60236278c3a9a245056404/Docke-vs-VM.png)
 
 
-![Alt text](https://images.app.goo.gl/mpfPBdaLGDz4qJibA)
-
-
