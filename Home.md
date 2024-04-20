@@ -29,3 +29,6 @@ Overall Status: <b><font color = amber> Differnces between Docker and VMs</b>
 | Deployment Flexibility | Can run multiple containers on one host | Each VM requires its own host
 
 | Scaling              | Horizontal scaling with containers | Vertical scaling with larger VM instances |
+
+
+
