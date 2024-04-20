@@ -7,7 +7,7 @@ Docker is a containerization platform that allows developers to package applicat
 
 Overall Status: <b><font color = amber> Differnces between Docker and VMs</b>
 
-| Aspect               | Docker Containers      | Virtual Machines (VMs) 
+| Aspect               | Docker Containers      | Virtual Machines (VMs) |
 |--|--|--|
 
 | Technology           | Containerization       | Virtualization |
