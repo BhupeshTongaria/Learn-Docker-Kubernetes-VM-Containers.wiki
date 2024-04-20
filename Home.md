@@ -7,26 +7,26 @@ Docker is a containerization platform that allows developers to package applicat
 
 Overall Status: <b><font color = amber> Differnces between Docker and VMs</b>
 
-| Aspect               | Docker Containers      | Virtual Machines (VMs)
+| Aspect               | Docker Containers      | Virtual Machines (VMs) 
 |--|--|--|
 
-| Technology           | Containerization       | Virtualization
+| Technology           | Containerization       | Virtualization |
 
-| Overhead             | Low                    | High
+| Overhead             | Low                    | High |
 
-| Resource Usage       | Lightweight            | Resource-intensive
+| Resource Usage       | Lightweight            | Resource-intensive |
 
-| Isolation            | Process-level isolation | Full operating system isolation
+| Isolation            | Process-level isolation | Full operating system isolation |
 
-| Startup Time         | Seconds                | Minutes
+| Startup Time         | Seconds                | Minutes |
 
-| Operating System     | Shares host OS kernel  | Each VM has its own OS kernel
+| Operating System     | Shares host OS kernel  | Each VM has its own OS kernel |
 
-| Dependency Size      | Small (shared kernel)  | Large (includes full OS)
+| Dependency Size      | Small (shared kernel)  | Large (includes full OS) |
 
-| Performance          | Near-native            | Slightly degraded due to virtualization
+| Performance          | Near-native            | Slightly degraded due to virtualization |
 
-| Deployment Flexibility | Can run multiple containers on one host | Each VM requires its own host
+| Deployment Flexibility | Can run multiple containers on one host | Each VM requires its own host |
 
 | Scaling              | Horizontal scaling with containers | Vertical scaling with larger VM instances |
 
