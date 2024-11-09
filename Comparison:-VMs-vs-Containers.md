@@ -1,5 +1,6 @@
 ---
-## Before VMs and Containers
+## Before VMs and Containers 
+Best video content : [link](https://www.youtube.com/watch?v=eyNBf1sqdBQ)]
 - **Application Deployment**: Applications were deployed directly on physical servers.
   - **One application per server** to avoid conflicts, leading to underutilized server capacity.
   
