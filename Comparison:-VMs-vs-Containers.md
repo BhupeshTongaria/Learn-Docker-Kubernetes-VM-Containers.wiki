@@ -78,6 +78,12 @@ In short:
 - **Docker Image** = A snapshot of the environment and app.
 - **Docker Container** = A running instance of an image.
 
+### Volume : dedicated folder on the host machine, a container can create files in this Volume, and can be used by future containers and other containers simultaneously
 
 ## Docker commands 
+```
  - Docker ps 
+ - Docker build 
+ - Docker Volume create shared-stuff [create a shared Volume on host machine ]
+ - Docker init [cerate a docker default configurations]
+```
