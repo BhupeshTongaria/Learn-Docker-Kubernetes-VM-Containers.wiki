@@ -79,4 +79,5 @@ In short:
 - **Docker Container** = A running instance of an image.
 
 
-
+## Docker commands 
+ - Docker ps 
