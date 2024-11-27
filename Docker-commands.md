@@ -96,6 +96,9 @@
 - `docker ps -a`: List all containers (including stopped ones).
 - `docker history <image>`: Show the history of an image.
 - `sudo systemctl status docker`: Use `systemctl status` with root privileges to  check the status of the Docker daemon.
+- `cat /etc/os-release`
+- `docker run alpine:3.17`
+- `docker run alpine:3.17`
 
 
 
