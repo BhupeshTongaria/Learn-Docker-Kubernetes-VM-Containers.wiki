@@ -81,3 +81,29 @@
 - `-v, --version`: Print version information and quit  
 
 **Run `docker COMMAND --help` for more information on a specific command.**
+
+
+
+---
+
+## **Docker Commands used**
+
+### **Information Commands**
+- `docker info`: Display system-wide information about Docker.
+- `docker version`: Show Docker version information.
+- `docker images`: List all images on the system.
+- `docker ps`: List all running containers.
+- `docker ps -a`: List all containers (including stopped ones).
+- `docker history <image>`: Show the history of an image.
+
+### **Container Management Commands**
+- `docker stop <container_name>`: Stop a running container.
+- `docker run <image>`: Run a container from the specified image (e.g., `docker run hello-world`).
+- `docker pull <image>`: Download an image from a registry.
+- `docker run ubuntu`: Run a container from the Ubuntu image.
+- `docker run nginx`: Run a container from the Nginx image.
+
+### **Miscellaneous Commands**
+- `clear`: Clear the terminal screen.
+
+---
