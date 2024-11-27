@@ -95,6 +95,9 @@
 - `docker ps`: List all running containers.
 - `docker ps -a`: List all containers (including stopped ones).
 - `docker history <image>`: Show the history of an image.
+- `sudo systemctl status docker`: Use `systemctl status` with root privileges to  check the status of the Docker daemon.
+
+
 
 ### **Container Management Commands**
 - `docker stop <container_name>`: Stop a running container.
