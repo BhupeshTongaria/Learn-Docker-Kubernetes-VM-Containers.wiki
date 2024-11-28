@@ -99,6 +99,17 @@
 - `cat /etc/os-release`
 - `docker run alpine:3.17`
 - `docker run alpine:3.17`
+- `docker run -it alpine:3.17 /bin/ash`
+- `cat /etc/os-release`
+- `whoami`
+- `docker container rm <CONTAINER_ID>`
+
+docker build -t welcome-to-docker . 
+docker run -d -p 8080:3000 --name web-server
+
+
+
+
 
 
 
