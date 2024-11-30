@@ -106,6 +106,8 @@
 
 docker build -t welcome-to-docker . 
 docker run -d -p 8080:3000 --name web-server
+$ docker run -it --rm -d -p 8080:80 --name web nginx
+
 
 
 
