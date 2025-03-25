@@ -14,3 +14,6 @@
 root@deaa216a6409:/# apt update && apt install -y openssh-server
 root@deaa216a6409:/# ps aux | grep sshd
 root         940  0.0  0.0   3328  1620 pts/0    S+   04:05   0:00 grep sshd
+
+root@deaa216a6409:/# service ssh start
+![image](https://github.com/user-attachments/assets/e881bd5e-3aa2-46b7-b0e4-231932ec32a0)
