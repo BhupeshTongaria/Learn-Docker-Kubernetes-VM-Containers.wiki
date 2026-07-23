@@ -86,4 +86,5 @@ In short:
  - Docker build 
  - Docker Volume create shared-stuff [create a shared Volume on host machine ]
  - Docker init [cerate a docker default configurations]
+ - Docker build -t xxx_1.0.7 -f dockerfile .
 ```
