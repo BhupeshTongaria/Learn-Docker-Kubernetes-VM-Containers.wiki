@@ -53,7 +53,7 @@ Best video content : [link](https://www.youtube.com/watch?v=eyNBf1sqdBQ)]
 # What is Docker
 Docker is a containerization platform that allows developers to package applications and their dependencies into lightweight, portable containers, enabling consistent deployment and scaling across various environments.
 
-
+Docker file > Docker Image [built by Docker software and stored in Repo/Image galleries/DockerHub] > Docker container
 -----------------------------------------------------------------------------------------------------------
 
 ### 1. **Dockerfile**  
